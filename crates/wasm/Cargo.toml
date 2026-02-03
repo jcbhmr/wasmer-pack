@@ -34,5 +34,5 @@ wai-bindgen-rust = { workspace = true }
 webc = { workspace = true }
 
 [dev-dependencies]
-tracing-subscriber = { version = "0.3.16", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
 wasmer-pack-testing = { path = "../testing" }
