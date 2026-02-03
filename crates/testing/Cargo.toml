@@ -24,4 +24,4 @@ wasmer-pack-cli = { version = "0.7.1", path = "../cli" }
 cargo-wasmer = "0.4.0"
 
 [dev-dependencies]
-tracing-subscriber = { version = "0.3.16", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
